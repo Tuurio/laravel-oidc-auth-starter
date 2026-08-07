@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "Tuurio/auth_samples",
+  "sourcePath": "auth_samples_laravel",
+  "sourceSha": "b7582d09518ce261a97ce8daaaf52a636b4eb60f",
+  "templateId": "laravel",
+  "managedFiles": [
+    {
+      "path": ".editorconfig",
+      "sha256": "f78cc5a2ef8ba61ad956d0f5db453748a981270f6a1b9f4a5a00df8690e7946d"
+    },
+    {
+      "path": ".env.example",
+      "sha256": "8279dd3214eabf785f8efcbfca73dce8b7a25e379bde6959e33a879384e20661"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "a40eb27ee0b545ca5b5542daaf99fec51f84f23b3766a6353864ef2a115bc51c"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "2df1871eb5af6dea386c7834dd98dd67c0320e77f3051c3bf0d1ac6b9abeb4d1"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "41e54abd62aa86fd5b731e0cd411c5bc7d4196a1f7aef363f434672da8fffa5d"
+    },
+    {
+      "path": ".styleci.yml",
+      "sha256": "8e7b438bc4ac85df1e2f928a1632b18ea78b5f65f68053b1d485d9e9d4770620"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "727fa4a4a0d68a29f5fc6ba910f8ba155ed94cddf20740b55ea9c31a1108782b"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "README.md",
+      "sha256": "4e86e652dfce423a8ff5177a14934a6012946e560850dee32c7b49bac887ff26"
+    },
+    {
+      "path": "app/Http/Controllers/Controller.php",
+      "sha256": "25d1c1ef8e6cc8a376553faacfba2b07d9dfaee9bdbb84f14f77517580e9deb1"
+    },
+    {
+      "path": "app/Http/Controllers/TuurioAuthController.php",
+      "sha256": "ebf29f4b3868a39419b23798089a7e967574ca0d462c7661c51d4463ef6b2408"
+    },
+    {
+      "path": "app/Http/Controllers/TuurioWebhookController.php",
+      "sha256": "05a26376abe04b83d53a472a34cccf6a8c334731bc53737da197053df0e0ef5b"
+    },
+    {
+      "path": "app/Models/User.php",
+      "sha256": "41d800ffd4887c75e66af8eaedc756edce052eb662baae357308c6e364a6c9d2"
+    },
+    {
+      "path": "app/Providers/AppServiceProvider.php",
+      "sha256": "caf306ef6a25a547bbb7edd5508a39b51c365083eb6dd58378cf2242018e94c7"
+    },
+    {
+      "path": "app/Support/TuurioOidcService.php",
+      "sha256": "f11704943dc4f2e5ce2e1364027ff9fa8b41341f3f1754b5240e6ef34139780e"
+    },
+    {
+      "path": "artisan",
+      "sha256": "f91a517c0c5d3a904c3f390933964a5e08ec1fc68146882730daac4aca4ffcec"
+    },
+    {
+      "path": "bootstrap/app.php",
+      "sha256": "02a8654e74028c7768574f80f9118d0a0464c7603e7c6304e077b032c1a92065"
+    },
+    {
+      "path": "bootstrap/cache/.gitignore",
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "bootstrap/cache/packages.php",
+      "sha256": "269d39fce155882dc01fd9c58a778b4c5b513095ac61649e1e06b421c5161094"
+    },
+    {
+      "path": "bootstrap/cache/services.php",
+      "sha256": "4194b1c487e1fe1e9410d0ab53fbe35964fca4c55c8cda5ceedd740e0c76370f"
+    },
+    {
+      "path": "bootstrap/providers.php",
+      "sha256": "f720e185207a343d4c19fc99dbb317a4187efbcd7d38a303a695bbdd77ffb943"
+    },
+    {
+      "path": "composer.json",
+      "sha256": "f7e28ac71a5485cedbdd5402ce8c8bf88adf1d2285b5bb506e8a897f9e4e2118"
+    },
+    {
+      "path": "composer.lock",
+      "sha256": "bc135dd58e1c2dbfcdf796ff944939f9786c23d47acc8571919d85414eac5e6e"
+    },
+    {
+      "path": "config/app.php",
+      "sha256": "78dcd36b226fd7b24057cb95f567cb6e96561c2406653892d8aef6dcea8461e4"
+    },
+    {
+      "path": "config/auth.php",
+      "sha256": "c7e204e9785c9f596d66fb884b493f658f2327f157646bdb4088efd6b3a7773f"
+    },
+    {
+      "path": "config/cache.php",
+      "sha256": "b8bcf382283330b94c0a602ff06452de819041ea709e28eea5065d51d1d7d085"
+    },
+    {
+      "path": "config/database.php",
+      "sha256": "06759b7b36b8641e9025fe03dd728970c4cb02d5b58ff709cbb0649987b4bfc2"
+    },
+    {
+      "path": "config/filesystems.php",
+      "sha256": "ba7060d7a23e490c3ce830656f6d24ad3ccf5b868e3293f2a12e411959dc5635"
+    },
+    {
+      "path": "config/logging.php",
+      "sha256": "299ec1ba5b5a803c8e20f666ae7628e442e856cc2ff7ac9e2adb17b97e8ad63b"
+    },
+    {
+      "path": "config/mail.php",
+      "sha256": "c43ff49a31c5f32ce21eb7159f2a4b3cd2f4074eaed5838d265646dbfedd3474"
+    },
+    {
+      "path": "config/queue.php",
+      "sha256": "6101774da7c8b79af46d0028f2b8b31a484c3f7eda10b76e5b27b6093ad364a4"
+    },
+    {
+      "path": "config/services.php",
+      "sha256": "f9ceac88fb6c2c071740436bf8cf3097832e6790586c3d37490cebabc32e83ed"
+    },
+    {
+      "path": "config/session.php",
+      "sha256": "f2e75e189021597e29940c0859c00c3088ec591e403768fff5143c5687a80f59"
+    },
+    {
+      "path": "database/.gitignore",
+      "sha256": "e758642d95e83e907e010b6e46b07b3f953c7cef11fe5ebefc2a77b9d7b4d5f7"
+    },
+    {
+      "path": "database/factories/UserFactory.php",
+      "sha256": "50bdc543f1b09d1a57260be55ad0e1a68aee4b34f63e1109dc94d9bcd3080526"
+    },
+    {
+      "path": "database/migrations/0001_01_01_000000_create_users_table.php",
+      "sha256": "10d79883bc08ce46510f9ad8b1830b4d06d586dc56ae2c8bac3b3e491f69a90f"
+    },
+    {
+      "path": "database/migrations/0001_01_01_000001_create_cache_table.php",
+      "sha256": "2ca8398390ecef8eaf72aeac7fefce67f7de631b6f2ec7b7081c8db8953215dc"
+    },
+    {
+      "path": "database/migrations/0001_01_01_000002_create_jobs_table.php",
+      "sha256": "9a03f01ec9fedcb6ab0bcde6858b793cc3fdd9f9ee9b3914a958a0a669ef829d"
+    },
+    {
+      "path": "database/seeders/DatabaseSeeder.php",
+      "sha256": "cf8e4b6e48360218bb5534f66419c955288f78338eb8a3dba9d8ac3394ec3dbc"
+    },
+    {
+      "path": "phpunit.xml",
+      "sha256": "44f3eb8cfa2d8662b15ca89a4b9c29fb902ac3596061c7f27a80c78b617d7ce5"
+    },
+    {
+      "path": "public/.htaccess",
+      "sha256": "b7e379c77639fd56144947dbae84c84eb466d9c686ea81f2f013ae85421da923"
+    },
+    {
+      "path": "public/assets/app.css",
+      "sha256": "6dfa0acc3b8068868f840fe2d479c202edefe5e16aa9bf09fb2396afa59913e6"
+    },
+    {
+      "path": "public/assets/favicon.svg",
+      "sha256": "4150ed3f52dcf0d3dd7e479c76f83354b268f27f9fa2422d9d217ee51e3805dd"
+    },
+    {
+      "path": "public/favicon.ico",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "public/index.php",
+      "sha256": "eba77cba39695b6bd091fe5211d481f7ebb2ce2d8d26230b5a609465d0a4aff9"
+    },
+    {
+      "path": "public/robots.txt",
+      "sha256": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f"
+    },
+    {
+      "path": "resources/views/auth/logout-callback.blade.php",
+      "sha256": "c35d8067c5a4b7336cd7549cd9b7b112fd0fc18ad960c0046de427a30947145d"
+    },
+    {
+      "path": "resources/views/home.blade.php",
+      "sha256": "43405c6384d23e4ada4276e648e7b8c5c90c35e67dd1bab4f7d5cd95d0442387"
+    },
+    {
+      "path": "resources/views/layouts/app.blade.php",
+      "sha256": "786136540f80e08a76393946d115ba69751c294e8e28a8caf6ba2053dd5e663e"
+    },
+    {
+      "path": "routes/console.php",
+      "sha256": "9adccc33e7dd400683e434774077c7fdb2f299c5712cedf16a43fdf56f2850fa"
+    },
+    {
+      "path": "routes/web.php",
+      "sha256": "fc90c84c7165b4eee3219136f24f3a6471903e496c9642f3198dafa11aa30ea1"
+    },
+    {
+      "path": "storage/app/.gitignore",
+      "sha256": "993b9e3709d7b5189da331725d1169d79e561a509db2490b722b525073d2d976"
+    },
+    {
+      "path": "storage/app/private/.gitignore",
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "storage/app/public/.gitignore",
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "storage/framework/.gitignore",
+      "sha256": "2d452d65596636197757afa17df52331c84da7bb74ee0f3462fd5be4eb6afdc6"
+    },
+    {
+      "path": "storage/framework/cache/.gitignore",
+      "sha256": "32f79194633ddb34f013c6ee8819d112104ff822357adf308ec385b46a7f42f6"
+    },
+    {
+      "path": "storage/framework/cache/data/.gitignore",
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "storage/framework/sessions/.gitignore",
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "storage/framework/testing/.gitignore",
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "storage/framework/views/.gitignore",
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "storage/framework/views/09cc302ad682305f0dd65beb8b5bbe57.php",
+      "sha256": "064d1e6a8760b8e60389b093dc6cf05b81f654c772885f6e073e4f8691bf5c96"
+    },
+    {
+      "path": "storage/framework/views/438a01c122ac52b63452c191f30ec34b.php",
+      "sha256": "6a843517e9ac527db666377bced514757de28eb3be4cfcec5c0f0cf76a716f9a"
+    },
+    {
+      "path": "storage/framework/views/9dacf9712eb896f8576a2d53b54a9c8a.php",
+      "sha256": "2ee3d2d201b3fa2c0d32bc3c379a3a614be20c2733a9836981058122dbfe79b6"
+    },
+    {
+      "path": "storage/framework/views/f0d3bc7900d5a1ad40fa67ed7ef22b2c.php",
+      "sha256": "66d1847df380ee1f8c9072eaeb095f8e34815ba66dbdb965cae69daca1218d1c"
+    },
+    {
+      "path": "storage/logs/.gitignore",
+      "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
+    },
+    {
+      "path": "storage/logs/laravel.log",
+      "sha256": "7fe213a013652fca222d81209b5d8f0493abe72c17016634bc06d94385dc34ec"
+    },
+    {
+      "path": "tests/Feature/HomePageTest.php",
+      "sha256": "54ae635140e72fecf0f5fc239f6ee95f3ffd95728730864a15cd48c3823e6ee0"
+    },
+    {
+      "path": "tests/TestCase.php",
+      "sha256": "c7c209f5579c42647c1f7b2a79ac828e8b54ac62a98442045a6e94fa2c0d0ebc"
+    }
+  ]
+}
