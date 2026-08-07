@@ -1,8 +1,9 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "sourceRepository": "Tuurio/auth_samples",
   "sourcePath": "auth_samples_laravel",
-  "sourceSha": "4230326da150f8a40dd45ecfa20bf3f556743d0e",
+  "sourceSha": "6833b4a83ac9aaa09f289f5de9d02aa1fa053e7d",
+  "packageSha256": "1bc349cae7682d6794bc3c6ede70b9b4a0c0989a124364994319da7fe910b216",
   "templateId": "laravel",
   "managedFiles": [
     {
