@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceRepository": "Tuurio/auth_samples",
   "sourcePath": "auth_samples_laravel",
-  "sourceSha": "b7582d09518ce261a97ce8daaaf52a636b4eb60f",
+  "sourceSha": "9563f082095c5c42d183566b37ffcd81abc64006",
   "templateId": "laravel",
   "managedFiles": [
     {
@@ -76,14 +76,6 @@
     {
       "path": "bootstrap/cache/.gitignore",
       "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
-    },
-    {
-      "path": "bootstrap/cache/packages.php",
-      "sha256": "269d39fce155882dc01fd9c58a778b4c5b513095ac61649e1e06b421c5161094"
-    },
-    {
-      "path": "bootstrap/cache/services.php",
-      "sha256": "4194b1c487e1fe1e9410d0ab53fbe35964fca4c55c8cda5ceedd740e0c76370f"
     },
     {
       "path": "bootstrap/providers.php",
@@ -246,28 +238,8 @@
       "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
     },
     {
-      "path": "storage/framework/views/09cc302ad682305f0dd65beb8b5bbe57.php",
-      "sha256": "064d1e6a8760b8e60389b093dc6cf05b81f654c772885f6e073e4f8691bf5c96"
-    },
-    {
-      "path": "storage/framework/views/438a01c122ac52b63452c191f30ec34b.php",
-      "sha256": "6a843517e9ac527db666377bced514757de28eb3be4cfcec5c0f0cf76a716f9a"
-    },
-    {
-      "path": "storage/framework/views/9dacf9712eb896f8576a2d53b54a9c8a.php",
-      "sha256": "2ee3d2d201b3fa2c0d32bc3c379a3a614be20c2733a9836981058122dbfe79b6"
-    },
-    {
-      "path": "storage/framework/views/f0d3bc7900d5a1ad40fa67ed7ef22b2c.php",
-      "sha256": "66d1847df380ee1f8c9072eaeb095f8e34815ba66dbdb965cae69daca1218d1c"
-    },
-    {
       "path": "storage/logs/.gitignore",
       "sha256": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d"
-    },
-    {
-      "path": "storage/logs/laravel.log",
-      "sha256": "7fe213a013652fca222d81209b5d8f0493abe72c17016634bc06d94385dc34ec"
     },
     {
       "path": "tests/Feature/HomePageTest.php",
