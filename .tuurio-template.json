@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "sourceRepository": "Tuurio/auth_samples",
   "sourcePath": "auth_samples_laravel",
-  "sourceSha": "fd87414e420b10fc0ca59d5552595d1b51be6230",
-  "packageSha256": "1bc349cae7682d6794bc3c6ede70b9b4a0c0989a124364994319da7fe910b216",
+  "sourceSha": "ee751281bb9cedc2d269c3e21e6e0d544cf2cbf8",
+  "packageSha256": "cb625c6ba70e33434779feb5755a6ff4f597a16290fd1ff42f2913f4a951a438",
   "templateId": "laravel",
   "managedFiles": [
     {
@@ -17,6 +17,14 @@
     {
       "path": ".gitattributes",
       "sha256": "a40eb27ee0b545ca5b5542daaf99fec51f84f23b3766a6353864ef2a115bc51c"
+    },
+    {
+      "path": ".github/social-preview.png",
+      "sha256": "1a701e9da330dfd088156b666ffa97b9f27ddc295b1416fd4e7fb88ca3321adc"
+    },
+    {
+      "path": ".github/social-preview.svg",
+      "sha256": "0791b0d03d69bf5684c34f7d24d230c068b3569c4988048809dc57bcdc93f480"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -40,7 +48,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "4e86e652dfce423a8ff5177a14934a6012946e560850dee32c7b49bac887ff26"
+      "sha256": "48eb959b6e7ca49d8d4dc3c5f5734e11dd99893e0e27d293e677af5ad80e373b"
     },
     {
       "path": "app/Http/Controllers/Controller.php",
